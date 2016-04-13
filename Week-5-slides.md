@@ -1,11 +1,8 @@
-class: center, middle
-
 ### Introduction to Web Development
 
 # Week 5
 ## More JavaScript
 
-.footnote[Made with [RemarkJS](https://github.com/gnab/remark)]
 ---
 
 ## Agenda
