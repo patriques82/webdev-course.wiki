@@ -16,5 +16,5 @@
 
 Save all 3 versions of the code, so that you can compare later.
 
-4. If time permits, extend your class from 4, e.g. create objects of different shape, or make them react to keyboard differently.
+If time permits, extend your class from 4, e.g. create objects of different shape, or make them react to keyboard differently.
 
