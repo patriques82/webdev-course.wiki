@@ -4,13 +4,16 @@
 * Practising OOP (object-oriented programming) in JavaScript 
 * Info about Project 3
 
-
-
-
-
-
-
-
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
 ## OOP in JavaScript
 
 1. Write procedural code for drawing a shape on a `<canvas>` and moving it using keyboard
