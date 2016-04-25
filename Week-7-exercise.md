@@ -13,5 +13,8 @@
    * create a prototype representing such a shape
    * create an object using that prototype that is drawn on `<canvas>` and can be moved
 3. Refactor the code again to use the new ECMAScript 6 syntax (`class`, `constructor`)
+
+Save all 3 versions of the code, so that you can compare later.
+
 4. If time permits, extend your class from 4, e.g. create objects of different shape, or make them react to keyboard differently.
 
