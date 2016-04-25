@@ -7,7 +7,7 @@
 ## OOP in JavaScript
 
 1. Write procedural code for drawing a shape on a `<canvas>` and moving it using keyboard
-2. Refactor your code from 1. using traditional (prototype-base) JavaScript syntax:
+2. Refactor your code from 1 using traditional (prototype-base) JavaScript syntax:
    * create a class representing such a shape
    * create an instance of that class that is drawn on `<canvas>` and can be moved
 3. Refactor the code again to use the new ECMAScript 6 syntax (`class`, `constructor`)
